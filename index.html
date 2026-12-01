@@ -124,6 +124,21 @@ footer b{color:var(--deep)}
 /* lightbox */
 #lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:50;padding:16px;cursor:zoom-out}
 #lb.on{display:flex}#lb img{max-width:100%;max-height:100%;border-radius:10px}
+
+/* travel */
+.tcard{background:#fff;border:1px solid var(--line);border-radius:22px;padding:22px 20px;margin:22px 0;box-shadow:0 10px 34px #0a3f4318;position:relative;overflow:hidden}
+.tcard::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:linear-gradient(180deg,var(--teal),var(--gold))}
+.tcard h3{margin:0;font-size:1.2rem;color:var(--deep)}
+.tcard .en3{color:var(--sub);font-size:.92rem;margin-bottom:10px}
+.tcard .hl{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:10px 0;font-weight:600;color:var(--deep)}
+.tcard .hl .en{font-weight:400}
+.ti{padding:10px 0;border-top:1px dashed var(--line)}
+.ti .en{font-size:.92rem;margin-top:2px}
+.ti b{color:var(--copper)}
+table.fee{border-collapse:collapse;margin:10px 0;width:100%;max-width:360px;font-size:.92rem}
+table.fee th,table.fee td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line)}
+table.fee th{color:var(--copper);font-weight:700}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
 </style>
 </head>
 <body>
@@ -151,6 +166,7 @@ footer b{color:var(--deep)}
 <nav class="top">
   <a href="#story">故事<small>Story</small></a>
   <a href="#perform">呈獻<small>Performances</small></a>
+  <a href="#travel">交通<small>Travel</small></a>
   <a href="#programme">程序<small>Programme</small></a>
   <a href="#invite">邀請<small>Invitation</small></a>
 </nav>
@@ -230,6 +246,14 @@ footer b{color:var(--deep)}
   </article>
 
   <div class="note rv">5/12 及 6/12 與當地教會合辦；12/12 及 13/12 為 CCEMC 教會事工。<br>5 and 6 December are organised together with the local churches. 12 and 13 December are hosted by our own church.</div>
+</section>
+
+<section id="travel">
+  <div class="eyebrow rv">GETTING THERE</div>
+  <h2 class="sec serif rv">Epsom 交通及泊車<small>Travel and parking in Epsom</small></h2>
+  <div class="divider"></div>
+  <div class="lead rv"><div class="zh">地點：Chinese Congregation Epsom Methodist Church, Ashley Road, Epsom, Surrey KT18 5AQ</div><div class="en">Venue: Chinese Congregation Epsom Methodist Church, Ashley Road, Epsom, Surrey KT18 5AQ</div></div>
+<div class="tcard rv"><h3>12月12日（星期六）</h3><div class="en3">Saturday 12 December · English</div><div class="hl"><div class="zh">星期六停車場需要付費。呈獻 3:00 至 5:00 pm，建議預留約 3 小時。</div><div class="en">Car parks charge on Saturdays. The performance runs from 3:00 to 5:00 pm, so allow about 3 hours.</div></div><div class="ti"><div class="zh"><b>建議停車場</b>：Upper High Street 停車場（RingGo 25706）或 Depot Road 停車場（RingGo 25702），兩者收費相同，可用 RingGo app 或現場付款。</div><div class="en"><b>Suggested car parks</b>: Upper High Street car park (RingGo 25706) or Depot Road car park (RingGo 25702). Both charge the same. Pay with the RingGo app or at the machine.</div></div><table class="fee"><tr><th>停車時間 Stay</th><th>收費 Charge</th></tr><tr><td>1 小時 1 hour</td><td>£2.00</td></tr><tr><td>2 小時 2 hours</td><td>£3.00</td></tr><tr><td>3 小時 3 hours</td><td>£3.50</td></tr><tr><td>5 小時 5 hours</td><td>£5.00</td></tr><tr><td>全日 All day</td><td>£8.00</td></tr></table><div class="btns"><a class="btn map" href="https://www.google.com/maps/search/?api=1&query=Upper%20High%20Street%20Car%20Park%2C%20Epsom%20KT17%204DU" target="_blank" rel="noopener">Upper High Street 地圖 Map</a><a class="btn map" href="https://www.google.com/maps/search/?api=1&query=Depot%20Road%20Car%20Park%2C%20Epsom%20KT17%204RJ" target="_blank" rel="noopener">Depot Road 地圖 Map</a></div><div class="ti"><div class="zh"><b>Ashley Centre 停車場</b>：最近教會，但收費較貴，適合短時間停車。</div><div class="en"><b>Ashley Centre car park</b>: the closest to the church, but more expensive. Best for short stays.</div></div><div class="ti"><div class="zh"><b>免費路邊泊車</b>：St Martin's Avenue 或 Downs Hill Road 一帶沒有泊車時間限制，步行到教會約 12 分鐘。由教會沿 Ashley Road 直行，經過 UCA（左邊），到小迴旋處後再行約 10 米，左轉便到。請留意黃線，亦不要阻擋住戶出入口。</div><div class="en"><b>Free street parking</b>: there are no time limits around St Martin's Avenue and Downs Hill Road, about a 12 minute walk from the church. From the church, go straight along Ashley Road, past UCA on the left, to the small roundabout. Go on for about 10 metres and turn left. Please keep off yellow lines and do not block driveways.</div></div><div class="btns"><a class="btn map" href="https://www.google.com/maps/search/?api=1&query=St%20Martin%27s%20Avenue%2C%20Epsom%20KT18" target="_blank" rel="noopener">St Martin's Avenue 地圖 Map</a></div></div><div class="tcard rv"><h3>12月13日（星期日）</h3><div class="en3">Sunday 13 December · 中文</div><div class="hl"><div class="zh">13/12 星期日，Epsom &amp; Ewell 議會所有停車場全日免費。</div><div class="en">On Sunday 13 December, all Epsom &amp; Ewell Borough Council car parks are free all day.</div></div><div class="ti"><div class="zh"><b>建議停車場</b>：Ashley Centre 停車場最近教會，步行數分鐘即到。如已滿，可前往 Upper High Street 或 Depot Road 停車場，同樣免費。呈獻 2:30 pm 開始，星期日停車場較繁忙，請預早到達。</div><div class="en"><b>Suggested car park</b>: the Ashley Centre car park is the closest, a few minutes' walk from the church. If it is full, Upper High Street and Depot Road car parks are also free. The performance starts at 2:30 pm. Car parks get busy on Sundays, so please arrive early.</div></div><div class="btns"><a class="btn map" href="https://www.google.com/maps/search/?api=1&query=Ashley%20Centre%20Car%20Park%2C%20Ashley%20Avenue%2C%20Epsom" target="_blank" rel="noopener">Ashley Centre 地圖 Map</a></div></div>  <div class="note rv">收費及免費日子以 <a href="https://www.epsom-ewell.gov.uk/car-parks" target="_blank" rel="noopener">Epsom &amp; Ewell 議會</a> 公佈為準，請留意現場告示。<br>Charges and free days follow the <a href="https://www.epsom-ewell.gov.uk/car-parks" target="_blank" rel="noopener">Epsom &amp; Ewell Borough Council</a> notices. Please check the signs on the day.</div>
 </section>
 
 <section id="programme">
